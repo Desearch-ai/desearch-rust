@@ -1,7 +1,7 @@
 # Desearch Rust SDK
 
 Run web searches against the Desearch index. The client calls the
-[Search API](https://www.desearch.ai/docs/guide/apis/search-api) and returns ranked
+[Search API](https://www.desearch.ai/docs/guide/apis/search-api?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-rust) and returns ranked
 pages, matching passages, an optional cited summary, and billing metadata.
 
 ## Install
@@ -19,9 +19,9 @@ tokio = { version = "1", features = ["macros", "rt"] }
 
 ## Run a search
 
-Create an API key in [Desearch Console](https://console.desearch.ai/) and set
+Create an API key in [Desearch Console](https://console.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-rust) and set
 `DESEARCH_API_KEY` in your shell or secret manager. See
-[Desearch pricing](https://www.desearch.ai/pricing) for current Search API rates.
+[Desearch pricing](https://www.desearch.ai/pricing?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-rust) for current Search API rates.
 
 Copy `examples/search.rs` to your application's `src/main.rs` and run:
 
